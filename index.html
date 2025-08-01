@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Navbar</title>
+    
+    <link rel="icon" href="https://res.cloudinary.com/dqwm8wgg8/image/upload/v1739287506/lqdko92v1mnsulox0s2i.png" type="image/x-icon">
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+
+        }
+        body{
+            font-family: 'Courier New', Courier, monospace;
+        }
+        .navbar{
+           background-color: rgb(0, 136, 255); 
+           padding: 15px 20px;
+           display: flex;
+           justify-content: space-between;
+           align-items: center;
+        }
+        .navbar .logo{
+            color: white;
+            font-size: 22px;
+            font-weight: bold;
+        }
+        .nav-links{
+            list-style: none;
+            display: flex;
+        }
+        .nav-links li{
+            position: relative;
+            margin:0 15px  ;
+        }
+        .nav-links a{
+            text-decoration: none;
+            color: white;
+            font-size: 18px;
+            padding: 10px;
+            display: block;
+
+        }
+        .nav-links a:hover{
+            color:red;
+        }
+        .dropdown{
+            display: none;
+            position: absolute;
+            background-color: rgb(0, 0, 0);
+            min-width: 150px;
+            top:100% ;
+            left: 0;
+            border-radius: 5px;
+
+
+        }
+        .dropdown li{
+            width: 100%;
+
+        }
+        .dropdown a{
+            font-size: 16px;
+            padding: 10px;
+            white-space: nowrap;
+        }
+        .nav-links li:hover .dropdown{
+            display: block;
+        }
+    </style>
+
+</head>
+<body>
+<nav class="navbar">
+<div class="logo">Navico</div>
+<ul class="nav-links">
+<li><a href="#">Home</a></li>z
+<li>
+    <a href="#">Coursers</a>
+    <ul class="dropdown">
+        <li><a href="#">1st year</a></li>
+        <li><a href="#">2nd year</a></li>
+        <li><a href="#">3rd year</a></li>
+    </ul>
+</li>
+<li><a href="#">profile</a></li>
+<li><a href="#">Contact</a></li>
+<li><a href="#">Login</a></li>
+<li><a href="#">Registration</a></li>
+</ul>
+</nav>
+</body>
+</html>
